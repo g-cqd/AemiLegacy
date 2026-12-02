@@ -1,5 +1,5 @@
 {
-  "originHash" : "da73ab5efb4207cebf5c75a4e92aa515d42b64a9b8a8bad5bc9453da6bb76d69",
+  "originHash" : "41c0f5d53299f0397f9befdba5a9fa20e9fbd5c285b84b0cc919e3012586aa60",
   "pins" : [
     {
       "identity" : "aemi",
@@ -14,7 +14,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/g-cqd/Obfuscation.git",
       "state" : {
-        "revision" : "753af44cd26fa07dfc83f2dfa781fb0ad2fd07f7"
+        "revision" : "54edf49d7d1ebd52036e8c808cde49934576ca3b"
       }
     },
     {
