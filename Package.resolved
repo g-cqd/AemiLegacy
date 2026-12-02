@@ -1,12 +1,12 @@
 {
-  "originHash" : "812dd3220601dbdd3a7d2258ef7678033a8a96e347d2a4cc2cce6937265ba01d",
+  "originHash" : "da73ab5efb4207cebf5c75a4e92aa515d42b64a9b8a8bad5bc9453da6bb76d69",
   "pins" : [
     {
       "identity" : "aemi",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/g-cqd/Aemi.git",
       "state" : {
-        "revision" : "3086356640a9d5128a5fb460058c84c8ef1e7530"
+        "revision" : "1bd9267f1c39dc1cb8b40dd0dd5360d02c4c331b"
       }
     },
     {
@@ -22,8 +22,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/apple/swift-asn1.git",
       "state" : {
-        "revision" : "97fd57437fc94cfa6b62f2b8f84c50f433534e17",
-        "version" : "1.7.5"
+        "revision" : "811e7af3a1829600a9bc34e03ff70d2e849c28c7",
+        "version" : "1.7.6"
       }
     },
     {

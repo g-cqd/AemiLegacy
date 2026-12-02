@@ -29,7 +29,7 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/g-cqd/Aemi.git",
-            revision: "3086356640a9d5128a5fb460058c84c8ef1e7530"
+            revision: "1bd9267f1c39dc1cb8b40dd0dd5360d02c4c331b"
         )
     ],
     targets: [
