@@ -25,11 +25,11 @@ let package = Package(
         .package(url: "https://github.com/apple/swift-log.git", from: "1.16.2"),
         .package(
             url: "https://github.com/g-cqd/Obfuscation.git",
-            revision: "bc2da6d21a5b6b6607b6080bdfadf79dc82dd1f2"
+            revision: "99b21d02fefd651485d89117e9a52e840a05e05d"
         ),
         .package(
             url: "https://github.com/g-cqd/Aemi.git",
-            revision: "3f1a8630486aded74a342b16cd6110d159ea6531"
+            revision: "03770724341abae41da27333f0c0786962fd7040"
         )
     ],
     targets: [
