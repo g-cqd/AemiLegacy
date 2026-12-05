@@ -29,13 +29,14 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/g-cqd/Aemi.git",
-            revision: "b86504c0479f3e566490e447febc8d70a621822b"
+            revision: "3f1a8630486aded74a342b16cd6110d159ea6531"
         )
     ],
     targets: [
         .macro(
             name: "AemiLegacyMacros",
             dependencies: [
+                .product(name: "AemiMacroSupport", package: "Aemi"),
                 .product(name: "SwiftCompilerPlugin", package: "swift-syntax"),
                 .product(name: "SwiftDiagnostics", package: "swift-syntax"),
                 .product(name: "SwiftParser", package: "swift-syntax"),
