@@ -1,12 +1,12 @@
 {
-  "originHash" : "f77a1052c2adff85709bec0f0d533a0671f94262ed85b88d57646bf278f8dbca",
+  "originHash" : "ff17f1edb1b88acee6c76d5bc32aa4c2fedf71ec813e3183e8594ebda9917a92",
   "pins" : [
     {
       "identity" : "aemi",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/g-cqd/Aemi.git",
       "state" : {
-        "revision" : "c9d567f6784b644631f69ca8625b137dadc64e9d"
+        "revision" : "bfd74c8ca7d26531f8d71e6c4635c7370009b3ba"
       }
     },
     {
@@ -14,7 +14,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/g-cqd/Obfuscation.git",
       "state" : {
-        "revision" : "54edf49d7d1ebd52036e8c808cde49934576ca3b"
+        "revision" : "e09b19aaf4aebb91a5619b9ae86524c6ae9d94ef"
       }
     },
     {
@@ -51,6 +51,15 @@
       "state" : {
         "revision" : "c7413d967b97aae67c46452bf7645bdb7b200e8e",
         "version" : "1.17.2"
+      }
+    },
+    {
+      "identity" : "swift-subprocess",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftlang/swift-subprocess.git",
+      "state" : {
+        "revision" : "dbe21bd7dfd4ffef8c32588918542a8abfa1b54c",
+        "version" : "1.0.2"
       }
     },
     {
