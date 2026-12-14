@@ -14,7 +14,8 @@ let package = Package(
         .iOS(.v18), .macOS(.v15), .tvOS(.v18), .watchOS(.v11), .visionOS(.v2), .macCatalyst(.v18)
     ],
     products: [
-        .library(name: "Aemi", targets: ["Aemi"]),
+        .library(name: "AemiLegacy", targets: ["AemiLegacy"]),
+        .library(name: "Aemi", targets: ["AemiLegacy"]),
         .library(name: "AemiCore", targets: ["AemiCore"]),
         .library(name: "AemiUI", targets: ["AemiUI"]),
         .library(name: "AemiTesting", targets: ["AemiTesting"]),
@@ -46,13 +47,14 @@ let package = Package(
             ]
         ),
         .target(
-            name: "Aemi",
+            name: "AemiLegacy",
             dependencies: [
                 "AemiCore",
                 "AemiUI",
                 "Loggable",
                 .product(name: "InternedStrings", package: "Obfuscation")
             ],
+            path: "Sources/Aemi",
             swiftSettings: appSettings
         ),
         .target(name: "AemiCore", swiftSettings: appSettings),
