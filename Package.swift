@@ -30,7 +30,7 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/g-cqd/Aemi.git",
-            from: "0.1.12"
+            from: "0.1.13"
         )
     ],
     targets: [
